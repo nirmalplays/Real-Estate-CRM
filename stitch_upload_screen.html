@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e6e8ea",
+                        "surface-tint": "#565e74",
+                        "on-primary-container": "#7c839b",
+                        "surface-container": "#eceef0",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary": "#000000",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#bcc7de",
+                        "on-tertiary-container": "#79849a",
+                        "tertiary-fixed": "#d8e3fb",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c6c6cd",
+                        "background": "#f7f9fb",
+                        "primary": "#000000",
+                        "secondary-container": "#d5e3fc",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dae2fd",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#45464d",
+                        "on-background": "#191c1e",
+                        "secondary": "#515f74",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-tertiary-fixed": "#111c2d",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#bec6e0",
+                        "surface": "#f7f9fb",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d8dadc",
+                        "on-tertiary-fixed-variant": "#3c475a",
+                        "on-surface": "#191c1e",
+                        "outline": "#76777d",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#131b2e",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "tertiary-container": "#111c2d",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-secondary-container": "#57657a",
+                        "on-primary-fixed": "#131b2e",
+                        "surface-variant": "#e0e3e5",
+                        "surface-bright": "#f7f9fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .mic-pulse {
+            box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.4);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.2); }
+            70% { transform: scale(1); box-shadow: 0 0 0 30px rgba(0, 0, 0, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 0, 0, 0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">menu</span>
+</button>
+<h1 class="font-manrope font-bold tracking-tight text-lg text-slate-900 dark:text-slate-50">Voice Upload</h1>
+</div>
+<div class="flex items-center">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant/15">
+<img alt="Architectural curator profile" data-alt="Professional portrait of a male architect in a modern studio with soft daylight and clean minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaZI7TTpER2MTZ0Fli-W4hp17HLUurU28evg5oWSJcyGwkt26S4oSp1rpEnH_aHoWlsX6P8_JGfTbTFOk74Ll6ND80t2gVwo9o-2dWwFGKnz_5vSmEkumal6iaj4hpkzzY_qTbs9XHcqwgNDOLzTANcwBHNFoD88sRrv9Lks5Vd-5WOLoZtCHvuZy4xJhz01u1mFZuZ8OUX9NWRArG1rH_auSZEzTWFU4b-MfiD2ghYcwcwYbRWE5iTBf489oDUFIdojt62o559Uw"/>
+</div>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="min-h-screen pt-16 pb-24 flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Subtle Architectural Background Texture -->
+<div class="absolute inset-0 z-0 pointer-events-none opacity-5">
+<div class="w-full h-full" style="background-image: radial-gradient(#000 1px, transparent 1px); background-size: 40px 40px;"></div>
+</div>
+<section class="relative z-10 w-full max-w-xl px-8 flex flex-col items-center text-center">
+<!-- Context Badge -->
+<div class="mb-8">
+<span class="inline-flex items-center px-4 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold uppercase tracking-[0.2em]">
+                    New Curator Note
+                </span>
+</div>
+<!-- Voice Visualization / Placeholder -->
+<div class="w-full h-32 flex items-center justify-center gap-1 mb-16">
+<!-- Static Waveform as Placeholder for Animation -->
+<div class="w-1.5 h-6 bg-primary/20 rounded-full"></div>
+<div class="w-1.5 h-12 bg-primary/30 rounded-full"></div>
+<div class="w-1.5 h-20 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-24 bg-primary/60 rounded-full"></div>
+<div class="w-1.5 h-16 bg-primary rounded-full"></div>
+<div class="w-1.5 h-28 bg-primary rounded-full"></div>
+<div class="w-1.5 h-20 bg-primary/60 rounded-full"></div>
+<div class="w-1.5 h-24 bg-primary/40 rounded-full"></div>
+<div class="w-1.5 h-12 bg-primary/30 rounded-full"></div>
+<div class="w-1.5 h-8 bg-primary/20 rounded-full"></div>
+</div>
+<!-- Main Interactive Recording Button -->
+<div class="relative group">
+<!-- Outer Ring -->
+<div class="absolute inset-0 bg-primary/5 rounded-full scale-125 transition-transform duration-700 group-hover:scale-150"></div>
+<button class="relative w-40 h-40 bg-primary rounded-full flex items-center justify-center mic-pulse active:scale-95 transition-transform duration-150 shadow-2xl">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+<div class="mt-12 space-y-2">
+<h2 class="font-headline text-2xl font-extrabold tracking-tight text-primary">Tap to Record</h2>
+<p class="font-body text-on-surface-variant max-w-xs mx-auto leading-relaxed">
+                    Describe the spatial feeling, materials, and lighting of the property.
+                </p>
+</div>
+<!-- Secondary Actions -->
+<div class="mt-16 flex flex-col items-center gap-6">
+<button class="text-error font-semibold tracking-wide text-sm hover:opacity-70 transition-opacity uppercase px-8 py-3">
+                    Cancel
+                </button>
+</div>
+</section>
+<!-- Asymmetric Detail: Metadata Card -->
+<div class="absolute bottom-32 left-8 md:left-24 hidden md:block">
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl p-6 rounded-xl shadow-sm border border-outline-variant/15 w-64">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">domain</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Active Listing</span>
+</div>
+<p class="font-headline font-bold text-slate-900">Penthouse at The Spire</p>
+<p class="font-body text-xs text-on-surface-variant mt-1">ID: #4429-AX</p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-2 pb-8 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl rounded-t-2xl" style="box-shadow: 0px -4px 24px rgba(15, 23, 42, 0.04);">
+<!-- Discover -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 px-4 py-1.5 hover:text-slate-600 dark:hover:text-slate-300" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Discover</span>
+</a>
+<!-- Portfolio -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 px-4 py-1.5 hover:text-slate-600 dark:hover:text-slate-300" href="#">
+<span class="material-symbols-outlined">domain</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Portfolio</span>
+</a>
+<!-- Upload (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 rounded-xl px-4 py-1.5 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mic_none</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Upload</span>
+</a>
+<!-- Chat -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 px-4 py-1.5 hover:text-slate-600 dark:hover:text-slate-300" href="#">
+<span class="material-symbols-outlined">maps_ugc</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Chat</span>
+</a>
+</nav>
+</body></html>

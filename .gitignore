@@ -1,0 +1,40 @@
+# ─── Environment / secrets ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── Dependencies ─────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Build outputs ────────────────────────────────────────────
+dist/
+build/
+.next/
+out/
+
+# ─── Expo / React Native ──────────────────────────────────────
+.expo/
+expo-env.d.ts
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# ─── OS & Editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ─── Uploads (local temp files) ───────────────────────────────
+backend/uploads/*
+!backend/uploads/.gitkeep

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Slate &amp; Spire | Client Matching</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#79849a",
+                        "on-secondary-container": "#57657a",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#515f74",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "inverse-primary": "#bec6e0",
+                        "tertiary": "#000000",
+                        "tertiary-fixed-dim": "#bcc7de",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-container": "#eceef0",
+                        "on-secondary": "#ffffff",
+                        "outline": "#76777d",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "background": "#f7f9fb",
+                        "on-surface": "#191c1e",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-highest": "#e0e3e5",
+                        "error-container": "#ffdad6",
+                        "surface": "#f7f9fb",
+                        "primary": "#000000",
+                        "on-surface-variant": "#45464d",
+                        "on-error-container": "#93000a",
+                        "on-background": "#191c1e",
+                        "surface-dim": "#d8dadc",
+                        "surface-bright": "#f7f9fb",
+                        "secondary-fixed": "#d5e3fc",
+                        "tertiary-container": "#111c2d",
+                        "on-tertiary-fixed": "#111c2d",
+                        "tertiary-fixed": "#d8e3fb",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f2f4f6",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-fixed-dim": "#bec6e0",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary-fixed-variant": "#3c475a",
+                        "on-primary-container": "#7c839b",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "secondary-container": "#d5e3fc",
+                        "surface-tint": "#565e74",
+                        "primary-container": "#131b2e",
+                        "outline-variant": "#c6c6cd",
+                        "on-primary-fixed": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm { text-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-white/80 backdrop-blur-xl sticky top-0 z-50 flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 overflow-hidden rounded-full ring-2 ring-surface-container">
+<img alt="Architectural Consultant Profile" data-alt="professional portrait of a high-end real estate consultant in a sharp charcoal suit with architectural office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT3Y6LxHIHf_7Lc_-O5RNYKj4nICTlTPGOhxJsP053ocBrGzypeQ6ma2qAlXDnidESTenBqyO9wF9K5vfeZLMtGb1WUmJBiFCp798fewbnSq2C5cVDboY6nMpVpFVTfB_wQHPiIPUJUq6GJ4EBh1WCOfS7Ezq_AbN34DAfOJ39cQD0wyaChY7jAB2zNWPfMLOXDUS9M-EkG_eiea9eDXAvMl8TjFxTmBQOwIt9nWtphsTy6MwkV37tx9KGhakTnZGKh_rBqT5EYc4"/>
+</div>
+<h1 class="text-2xl font-black tracking-tighter text-slate-900 font-headline uppercase">Slate &amp; Spire</h1>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<nav class="flex space-x-6 text-sm font-bold uppercase tracking-widest font-label">
+<a class="text-slate-900 transition-opacity hover:opacity-80" href="#">Matches</a>
+<a class="text-slate-500 transition-opacity hover:opacity-80" href="#">Clients</a>
+<a class="text-slate-500 transition-opacity hover:opacity-80" href="#">Portfolio</a>
+<a class="text-slate-500 transition-opacity hover:opacity-80" href="#">Search</a>
+</nav>
+</div>
+<button class="material-symbols-outlined text-slate-900 transition-opacity hover:opacity-80 p-2 rounded-full hover:bg-surface-container-low" data-icon="notifications">
+            notifications
+        </button>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-12 pb-24">
+<!-- Search & Filters Section -->
+<section class="mb-16">
+<div class="mb-8">
+<h2 class="text-display-lg font-headline font-extrabold text-5xl tracking-tight mb-2">Refine Matching</h2>
+<p class="text-on-surface-variant font-body text-lg">Curating high-precision property alignments for your portfolio.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0px_12px_32px_rgba(25,28,30,0.04)] grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Localities -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Localities</label>
+<div class="relative group">
+<input class="w-full bg-surface-container-low border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-colors py-3 px-1 font-body text-sm placeholder:text-on-secondary-container/50" placeholder="Chelsea, Soho" type="text"/>
+</div>
+</div>
+<!-- Budget Range -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Budget Range</label>
+<select class="w-full bg-surface-container-low border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-colors py-3 px-1 font-body text-sm">
+<option>$1M - $5M</option>
+<option>$5M - $10M</option>
+<option>$10M+</option>
+</select>
+</div>
+<!-- BHK -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Bedrooms (BHK)</label>
+<div class="flex gap-2 mt-1">
+<button class="w-10 h-10 rounded-full flex items-center justify-center border border-outline-variant text-xs font-bold hover:bg-primary hover:text-on-primary transition-all">2</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary text-xs font-bold">3</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center border border-outline-variant text-xs font-bold hover:bg-primary hover:text-on-primary transition-all">4+</button>
+</div>
+</div>
+<!-- Property Type -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Property Type</label>
+<select class="w-full bg-surface-container-low border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-colors py-3 px-1 font-body text-sm">
+<option>Penthouse</option>
+<option>Townhouse</option>
+<option>Loft</option>
+<option>Estate</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Ranked Property Matches -->
+<section class="space-y-12">
+<div class="flex items-end justify-between mb-8">
+<div>
+<span class="inline-block px-3 py-1 bg-primary-fixed text-on-primary-fixed text-[10px] font-bold uppercase tracking-widest rounded-full mb-4">Real-Time Sync</span>
+<h3 class="text-3xl font-headline font-bold text-slate-900 tracking-tight">Priority Matches</h3>
+</div>
+<div class="flex gap-4">
+<button class="text-sm font-label font-semibold text-on-surface-variant border-b border-transparent hover:border-primary transition-all pb-1">Recently Added</button>
+<button class="text-sm font-label font-bold text-primary border-b-2 border-primary transition-all pb-1">Highest Match</button>
+</div>
+</div>
+<!-- Property Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Property Card 1 -->
+<div class="group flex flex-col md:flex-row bg-surface-container-lowest overflow-hidden transition-all duration-300">
+<div class="md:w-5/12 relative overflow-hidden">
+<img alt="Luxury Penthouse Exterior" class="h-full w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="modern architectural penthouse with glass walls and large balcony overlooking a dusk city skyline" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMYKu26ZFAfbPkDIKHZ3X9RCte29ugiznJS8dfrOOXWx-kdSQCpu2NbOvIycwTbRMoMxarHYdj0tSWVKseqggog9oEdkxgBzAoJ6y_2k2H-S0WVhCLZaEgb1q9mErM4Fkgii9LXQI7B5jfnwtVMnvXjCLb0Upw-8wVS2GjJP5DGbuHjHLM6k6vG1BdEjeO1LYyihhJVqIsuArIpWUUUlzmXa9Q4pEvUw_o75b4rmN8DxrIZXcTfKCasEIMVJkv81Lyg6b_rC_pSlo"/>
+<div class="absolute top-4 left-4 bg-primary text-white w-14 h-14 rounded-full flex flex-col items-center justify-center shadow-xl">
+<span class="text-xs font-bold leading-none">98%</span>
+<span class="text-[8px] uppercase font-black">Match</span>
+</div>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-tertiary-container">Chelsea Quarter</span>
+<span class="text-xl font-headline font-extrabold">$4,850,000</span>
+</div>
+<h4 class="text-2xl font-headline font-bold mb-2 text-slate-900 leading-tight">The Obsidian Suite</h4>
+<p class="text-sm text-on-surface-variant font-body mb-6">242 W 23rd St, Penthouse A, New York</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Space</p>
+<p class="font-headline font-bold text-sm">3,450 Sq Ft</p>
+</div>
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Layout</p>
+<p class="font-headline font-bold text-sm">4 BHK / 4.5 Bath</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-4 font-label font-bold text-xs uppercase tracking-widest transition-transform active:scale-95 duration-150">View Details</button>
+<button class="p-4 bg-secondary-container text-on-secondary-container flex items-center justify-center transition-transform active:scale-95 duration-150">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="group flex flex-col md:flex-row bg-surface-container-lowest overflow-hidden transition-all duration-300">
+<div class="md:w-5/12 relative overflow-hidden">
+<img alt="Luxury Soho Townhouse" class="h-full w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="classic red brick soho townhouse with large industrial windows and elegant black metal entrance stairs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMcggV_tfRuvXZ9cCsYQ53LW46gk_3dPWSV4r7vaHXJkC18JvBrGnUjMGXX2GP4PeRbU1o9YG6kLPjhq5gYzOenfApqQwUW85j12CCdIKpnEAs6i0atgihKwSPNNAte6Y6fLJvKdGlw4WERvSOp4NYx8EhvivER1cgSGRXT1ao6Vezii8HgykbmjCAmNfjvPaSzSLmx0gSlGqvsqhSM6sYa6BdTkFNVxa4CLrjHECVVLYu6s8MnMIoHThe8-_EBEfMAZhhkl6h39k"/>
+<div class="absolute top-4 left-4 bg-primary text-white w-14 h-14 rounded-full flex flex-col items-center justify-center shadow-xl">
+<span class="text-xs font-bold leading-none">92%</span>
+<span class="text-[8px] uppercase font-black">Match</span>
+</div>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-tertiary-container">Soho Historic District</span>
+<span class="text-xl font-headline font-extrabold">$6,200,000</span>
+</div>
+<h4 class="text-2xl font-headline font-bold mb-2 text-slate-900 leading-tight">Mercer Street Classic</h4>
+<p class="text-sm text-on-surface-variant font-body mb-6">112 Mercer St, Soho, New York</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Space</p>
+<p class="font-headline font-bold text-sm">4,100 Sq Ft</p>
+</div>
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Layout</p>
+<p class="font-headline font-bold text-sm">3 BHK / 3.5 Bath</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-4 font-label font-bold text-xs uppercase tracking-widest transition-transform active:scale-95 duration-150">View Details</button>
+<button class="p-4 bg-secondary-container text-on-secondary-container flex items-center justify-center transition-transform active:scale-95 duration-150">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="group flex flex-col md:flex-row bg-surface-container-lowest overflow-hidden transition-all duration-300">
+<div class="md:w-5/12 relative overflow-hidden">
+<img alt="Modern Loft Interior" class="h-full w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="expansive open-plan loft with polished concrete floors, minimalist white furniture, and soaring double-height ceilings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChBef2luy1xODKXtRtmC2GjZsd39MKOjyITls6y2JnAQZ1CSLe40X4y9ft20CjsLQuy_FhsPnENvmt7R7fqvWKS3Q9ESQdHK9ddwC0AOL8D0BadjY1LmGlTriYhptfCFUOGUb6R_cjH-XJDYOD0kB_o3whBYUdwdUMIQAMKIBnJUgtNp-7mSYzwT2yTFK3V2Rg5i4Ju51nQGXoaoVb4RMJQnFLqPwC8qktb4dOTebTvBfy_GnA2mMlk5H-r6QP8xoD6-6t6CkpZb8"/>
+<div class="absolute top-4 left-4 bg-primary text-white w-14 h-14 rounded-full flex flex-col items-center justify-center shadow-xl">
+<span class="text-xs font-bold leading-none">89%</span>
+<span class="text-[8px] uppercase font-black">Match</span>
+</div>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-tertiary-container">Tribeca lofts</span>
+<span class="text-xl font-headline font-extrabold">$3,750,000</span>
+</div>
+<h4 class="text-2xl font-headline font-bold mb-2 text-slate-900 leading-tight">The Lumina Atelier</h4>
+<p class="text-sm text-on-surface-variant font-body mb-6">45 Hudson St, Tribeca, New York</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Space</p>
+<p class="font-headline font-bold text-sm">2,800 Sq Ft</p>
+</div>
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Layout</p>
+<p class="font-headline font-bold text-sm">2 BHK / 2 Bath</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-4 font-label font-bold text-xs uppercase tracking-widest transition-transform active:scale-95 duration-150">View Details</button>
+<button class="p-4 bg-secondary-container text-on-secondary-container flex items-center justify-center transition-transform active:scale-95 duration-150">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Property Card 4 -->
+<div class="group flex flex-col md:flex-row bg-surface-container-lowest overflow-hidden transition-all duration-300">
+<div class="md:w-5/12 relative overflow-hidden">
+<img alt="Luxury Townhouse Interior" class="h-full w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="stately townhouse interior featuring a marble fireplace, herringbone wood floors, and floor-to-ceiling bookshelves in a study" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPZkvQ627vq1sbY-KPBy6mtVWwRthL-f_vmtBKQsCBmeWtdYOxulZ9ZZAOdq6l5gJp0F67w7CSLY2mFNZXTbeJb1stuFX-e33T_T2GuB7uG46PUx7m9Tt3TZ1RUcZzyvpsKRcH2Wi_ErMxpLgKdztmmDtC6osNsWlbXC-8HDWnAGZL_AdZw4lSxcA8Xk6pa5z6Q9HOrzRE1NxLPql_l9zqIyrQsjAqmgnwlgmtSu2mjwYZ5xkwDibKykpb2_dl7YdYpQDNnCy-dAg"/>
+<div class="absolute top-4 left-4 bg-primary text-white w-14 h-14 rounded-full flex flex-col items-center justify-center shadow-xl">
+<span class="text-xs font-bold leading-none">85%</span>
+<span class="text-[8px] uppercase font-black">Match</span>
+</div>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-tertiary-container">West Village Estate</span>
+<span class="text-xl font-headline font-extrabold">$7,900,000</span>
+</div>
+<h4 class="text-2xl font-headline font-bold mb-2 text-slate-900 leading-tight">Greenwich Residence</h4>
+<p class="text-sm text-on-surface-variant font-body mb-6">14 Perry St, West Village, New York</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Space</p>
+<p class="font-headline font-bold text-sm">5,200 Sq Ft</p>
+</div>
+<div class="bg-surface-container-low p-3">
+<p class="text-[9px] uppercase font-bold text-on-tertiary-container mb-1">Layout</p>
+<p class="font-headline font-bold text-sm">5 BHK / 6 Bath</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-4 font-label font-bold text-xs uppercase tracking-widest transition-transform active:scale-95 duration-150">View Details</button>
+<button class="p-4 bg-secondary-container text-on-secondary-container flex items-center justify-center transition-transform active:scale-95 duration-150">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 backdrop-blur-xl border-t border-slate-200/20 shadow-[0px_-4px_24px_rgba(0,0,0,0.04)] rounded-t-lg">
+<a class="flex flex-col items-center justify-center text-slate-900 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-slate-900 after:rounded-full transition-all scale-105 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="vitals">vitals</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Matches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-700 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Clients</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-700 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="domain">domain</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Portfolio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-700 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Search</span>
+</a>
+</nav>
+<!-- FAB for adding new Client/Search -->
+<button class="fixed right-6 bottom-10 md:bottom-12 z-40 bg-primary text-on-primary w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+</body></html>
